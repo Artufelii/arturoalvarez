@@ -65,6 +65,7 @@ const About = () => {
 				</div>
 			</div>
 			<ul className="skills">
+				<h2>My Stack</h2>
 				<li className="skill" onClick={() => setShowLanguages(!showLanguages)}>
 					<div className="name">
 						<p>Languages</p>
