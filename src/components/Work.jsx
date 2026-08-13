@@ -1,8 +1,8 @@
-const Work = ({ img, title, type, year, desc, tech, url, reverse = false }) => {
+const Work = ({ img, title, type, year, desc, tech, url, github, reverse = false }) => {
 	return (
 		<div className={`card ${reverse ? 'row-reverse' : ''}`}>
 			<div className="image-container">
-				<img src={img} alt="Example" />
+				<img src={img} alt={`${title} project screenshot`} />
 			</div>
 			<div className="info">
 				<h2 className="info-title">
@@ -20,9 +20,13 @@ const Work = ({ img, title, type, year, desc, tech, url, reverse = false }) => {
 				</div>
 				<ul className="technologies">
 					{tech.map((t, i) => <li key={i}>{t}</li>)}
-					
 				</ul>
-				<a href={url} className="see" target='_blank'>See project</a>
+				<div className="project-links">
+					<a href={url} className="see" target='_blank' rel='noopener noreferrer'>Live demo</a>
+					{github && (
+						<a href={github} className="see" target='_blank' rel='noopener noreferrer'>View code</a>
+					)}
+				</div>
 			</div>
 		</div>
 	)

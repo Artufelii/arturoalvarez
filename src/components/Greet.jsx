@@ -8,7 +8,7 @@ const Greet = () => {
 			</div>
 			<div className="me">
 					<p>
-						I am a passionate and dedicated software developer with a strong background in web development. I have experience working with various programming languages and frameworks, and I am always eager to learn new technologies and improve my skills. My goal is to create innovative and user-friendly applications that make a positive impact on people's lives.
+						I'm a Software engineer with hands-on experience building scalable web applications across the full stack. I thrive in collaborative environments and enjoy working alongside talented teams to solve complex problems. Always curious, always learning — I bring energy, clean code, and a commitment to delivering products that make a real difference.
 					</p>
 			</div>
 			<div className="contact">
