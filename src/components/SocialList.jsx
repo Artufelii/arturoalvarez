@@ -1,7 +1,7 @@
 import github from '../assets/Vector.svg'
 import linkedin from '../assets/Linkedin icon.svg'
-import instagram from '../assets/instagram.webp'
-import facebook from '../assets/facebook.webp'
+//import instagram from '../assets/instagram.webp'
+//import facebook from '../assets/facebook.webp'
 
 const SocialList = () => {
 	return(
@@ -16,7 +16,7 @@ const SocialList = () => {
 					<img src={linkedin} alt="" />
 				</a>
 			</li>
-			<li style={{width: 20, height: 20}}>
+			{/*<li style={{width: 20, height: 20}}>
 				<a href="https://www.instagram.com/artufelii/" className="a" target="_blank" aria-label="Visit my Instagram profile">
 					<img src={instagram} alt="" style={{maxWidth: '100%', maxHeight: '100%'}}/>
 				</a>
@@ -25,7 +25,7 @@ const SocialList = () => {
 				<a href="https://www.facebook.com/artufeli/" className="a" target="_blank" aria-label="Visit my Facebook profile">
 					<img src={facebook} alt="" style={{maxWidth: '100%', maxHeight: '100%'}}/>
 				</a>
-			</li>
+			</li>*/}
 		</ul>
 	)
 }

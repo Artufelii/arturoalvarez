@@ -23,7 +23,7 @@ export const jobs = [
     year:'2022',
     desc:'A full-stack web application for business registration and census management in Coacalco City, Mexico. Built with a Rust backend for reliable data processing and a React frontend for a smooth user experience.',
     tech:['Rust', 'Rocket', 'React', 'Typescript', 'MySQL'],
-    url:'https://censos-api.onrender.com/',
+    url:'http://arturoalvarez.servehalflife.com:8084/',
     github:'https://github.com/Artufelii/censos-app'
   },
   {
@@ -32,9 +32,9 @@ export const jobs = [
     title:'El Rincon',
     type:'Full Stack dev',
     year:'2022',
-    desc:'A full-featured administrative system for a restaurant, providing an online menu and management tools. Built with Next.js for performance and MongoDB for flexible data management.',
+    desc:'A full-featured administrative system for a restaurant, providing an online menu and management tools. Built with Next.js for performance and MongoDB for flexible data management, using sockets for real-time communication with the database.',
     tech:['Next.js', 'MongoDB', 'Mongoose'],
-    url:'https://restaurante-web-eta.vercel.app/',
+    url:'http://arturoalvarez.servehalflife.com:8083/',
     github:'https://github.com/Artufelii/restaurante-web'
   },
   {
