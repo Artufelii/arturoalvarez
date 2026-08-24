@@ -61,7 +61,7 @@ export const jobs = [
   },
   {
     id: 5,
-    img:"src/assets/FragMods_main.png",
+    img:"https://res.cloudinary.com/fragmods/image/upload/v1787554404/FragMods_main_iyok0p.png",
     title:'Fragmods',
     type:'Full Stack dev',
     year:'2019',
