@@ -12,8 +12,19 @@ import sql from './pngegg.png'
 import api from './api.webp'
 import rust from './rust.webp'
 import rocket from './rocket.webp'
+import operativo from './operativo.webp'
 
 export const jobs = [
+  {
+    id: 6,
+    img: operativo,
+    title:'Operativo',
+    type:'Full Stack dev',
+    year:'2025',
+    desc:'A desktop operations platform for a water utility: field reports, employee and department management, reporting and native printing. Built with Tauri 2, Rust, React 19 and MySQL, with JWT authentication and role-based access.',
+    tech:['Rust', 'Tauri', 'React', 'TypeScript', 'MySQL', 'Diesel'],
+    github:'https://github.com/Artufelii/operativo_app'
+  },
   {
     id: 1,
     img:"https://res.cloudinary.com/fragmods/image/upload/v1680906064/censos_t7jvni.png",

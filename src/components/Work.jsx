@@ -20,15 +20,17 @@ const Work = ({ img, title, type, year, desc, tech, url, github, reverse = false
           {tech.map((technology) => <li key={technology}>{technology}</li>)}
         </ul>
         <div className="project-links">
-          <a
-            href={url}
-            className="see"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Live demo of ${title} (opens in a new tab)`}
-          >
-            Live demo
-          </a>
+          {url && (
+            <a
+              href={url}
+              className="see"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Live demo of ${title} (opens in a new tab)`}
+            >
+              Live demo
+            </a>
+          )}
           {github && (
             <a
               href={github}
