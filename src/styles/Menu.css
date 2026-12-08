@@ -7,16 +7,25 @@
   background-color: #14161b;
   padding: 28px;
   color: #eceef4;
+  overflow-y: auto;
   transition: top 0.5s;
 }
 
 .show {
-  top: 0
+  top: 0;
 }
 
 .button {
-  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
   margin-left: auto;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
 }
 
 .cover ul {
