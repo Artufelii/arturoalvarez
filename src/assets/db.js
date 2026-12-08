@@ -13,7 +13,6 @@ import api from './api.webp'
 import rust from './rust.webp'
 import rocket from './rocket.webp'
 
-// TODO: Change url for live demos url on my own sever and check github repos 
 export const jobs = [
   {
     id: 1,
@@ -24,7 +23,7 @@ export const jobs = [
     desc:'A full-stack web application for business registration and census management in Coacalco City, Mexico. Built with a Rust backend for reliable data processing and a React frontend for a smooth user experience.',
     tech:['Rust', 'Rocket', 'React', 'Typescript', 'MySQL'],
     url:'http://arturoalvarez.servehalflife.com:8084/',
-    github:'https://github.com/Artufelii/censos-app'
+    github:'https://github.com/Artufelii/censos-api'
   },
   {
     id: 2,
@@ -65,10 +64,9 @@ export const jobs = [
     title:'Fragmods',
     type:'Full Stack dev',
     year:'2019',
-    desc:'An e-commerce platform for custom and competitive console controllers, allowing users to design and purchase personalized controllers for competitive gaming. Built with a Node.js and Express backend rendered via EJS, with MongoDB for product and order management and a responsive Bootstrap interface.',
+    desc:'An e-commerce platform for custom and competitive console controllers, allowing users to design and purchase personalized controllers for competitive gaming. Built with a Node.js and Express backend rendered via EJS, with MongoDB for product and order management and a responsive Bootstrap interface. Professional project: the source repository is not public.',
     tech:['Node js', 'MongoDB', 'ejs', 'Express', 'Bootstrap', 'Javascript'],
-    url:'http://arturoalvarez.servehalflife.com:8080/',
-    github:'https://github.com/FaBliiN/fragmods2020'
+    url:'http://arturoalvarez.servehalflife.com:8080/'
   }
 ]
 
