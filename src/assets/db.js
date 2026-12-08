@@ -13,8 +13,19 @@ import api from './api.webp'
 import rust from './rust.webp'
 import rocket from './rocket.webp'
 import operativo from './operativo.webp'
+import inmobiliaria from './inmobiliaria.webp'
 
 export const jobs = [
+  {
+    id: 7,
+    img: inmobiliaria,
+    title:'Roots Inmobiliaria',
+    type:'Full Stack dev',
+    year:'2026',
+    desc:'A real estate platform with a public property catalog and a private dashboard for properties, a lead pipeline and visit analytics. Includes testimonial moderation and granular roles and permissions, built with Laravel 12, React 19, TypeScript and MySQL.',
+    tech:['Laravel', 'React', 'TypeScript', 'MySQL', 'Sanctum', 'Vite'],
+    github:'https://github.com/Artufelii/inmobiliaria_app'
+  },
   {
     id: 6,
     img: operativo,
