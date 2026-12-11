@@ -27,7 +27,8 @@ export const jobs = [
     year:'2026',
     desc:'A real estate platform with a public property catalog and a private dashboard for properties, a lead pipeline and visit analytics. Includes testimonial moderation and granular roles and permissions, built with Laravel 12, React 19, TypeScript and MySQL.',
     tech:['Laravel', 'React', 'TypeScript', 'MySQL', 'Sanctum', 'Vite'],
-    url:'http://187.237.251.119/',
+    url:'https://rootsinmobiliaria.com.mx/',
+    urlLabel:'Live site',
     github:'https://github.com/Artufelii/inmobiliaria_app'
   },
   {
@@ -48,7 +49,7 @@ export const jobs = [
     year:'2022',
     desc:'A full-stack web application for business registration and census management in Coacalco City, Mexico. Built with a Rust backend for reliable data processing and a React frontend for a smooth user experience.',
     tech:['Rust', 'Rocket', 'React', 'Typescript', 'MySQL'],
-    url:'http://arturoalvarez.servehalflife.com:8084/',
+    url:'https://censos.arturoalvarez.website/',
     github:'https://github.com/Artufelii/censos-api'
   },
   {
@@ -59,7 +60,7 @@ export const jobs = [
     year:'2022',
     desc:'A full-featured administrative system for a restaurant, providing an online menu and management tools. Built with Next.js for performance and MongoDB for flexible data management, using sockets for real-time communication with the database.',
     tech:['Next.js', 'MongoDB', 'Mongoose'],
-    url:'http://arturoalvarez.servehalflife.com:8083/',
+    url:'https://elrincon.arturoalvarez.website/',
     github:'https://github.com/Artufelii/restaurante-web'
   },
   {
@@ -70,7 +71,7 @@ export const jobs = [
     year:'2021',
     desc:'A real estate platform that helps customers find the best prices for properties. Features a contact form for direct client-company communication, built with React and a Node.js backend.',
     tech:['React', 'MongoDB', 'Node', 'Express'],
-    url:'http://arturoalvarez.servehalflife.com:8081/',
+    url:'https://tuhogar.arturoalvarez.website/',
     github:'https://github.com/Artufelii/tuhogaraunclic'
   },
   {
@@ -81,7 +82,7 @@ export const jobs = [
     year:'2019',
     desc:'A web application for medicine price quotes and product availability inquiries. Combines a React frontend with a Python Flask API and MongoDB for seamless data management.',
     tech:['React', 'MongoDB', 'Python', 'Flask'],
-    url:'http://arturoalvarez.servehalflife.com:8082/',
+    url:'https://farmacia.arturoalvarez.website/',
     github:'https://github.com/Artufelii/farmaciajesus-api'
   },
   {
@@ -92,7 +93,7 @@ export const jobs = [
     year:'2019',
     desc:'An e-commerce platform for custom and competitive console controllers, allowing users to design and purchase personalized controllers for competitive gaming. Built with a Node.js and Express backend rendered via EJS, with MongoDB for product and order management and a responsive Bootstrap interface. Professional project: the source repository is not public.',
     tech:['Node js', 'MongoDB', 'ejs', 'Express', 'Bootstrap', 'Javascript'],
-    url:'http://arturoalvarez.servehalflife.com:8080/'
+    url:'https://fragmods.arturoalvarez.website/'
   }
 ]
 

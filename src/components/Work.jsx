@@ -1,4 +1,4 @@
-const Work = ({ img, title, type, year, desc, tech, url, github, reverse = false }) => {
+const Work = ({ img, title, type, year, desc, tech, url, urlLabel = 'Live demo', github, reverse = false }) => {
   return (
     <div className={`card ${reverse ? 'row-reverse' : ''}`}>
       <div className="image-container">
@@ -26,9 +26,9 @@ const Work = ({ img, title, type, year, desc, tech, url, github, reverse = false
               className="see"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Live demo of ${title} (opens in a new tab)`}
+              aria-label={`${urlLabel} for ${title} (opens in a new tab)`}
             >
-              Live demo
+              {urlLabel}
             </a>
           )}
           {github && (
