@@ -24,6 +24,7 @@ export const jobs = [
     year:'2026',
     desc:'A real estate platform with a public property catalog and a private dashboard for properties, a lead pipeline and visit analytics. Includes testimonial moderation and granular roles and permissions, built with Laravel 12, React 19, TypeScript and MySQL.',
     tech:['Laravel', 'React', 'TypeScript', 'MySQL', 'Sanctum', 'Vite'],
+    url:'http://187.237.251.119/',
     github:'https://github.com/Artufelii/inmobiliaria_app'
   },
   {
