@@ -390,6 +390,7 @@ hr {
   list-style: none;
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
   gap: 12px;
   padding: 0;
 }

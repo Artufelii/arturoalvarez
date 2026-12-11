@@ -14,6 +14,9 @@ import rust from './rust.webp'
 import rocket from './rocket.webp'
 import operativo from './operativo.webp'
 import inmobiliaria from './inmobiliaria.webp'
+import php from './php.webp'
+import laravel from './laravel.webp'
+import tauri from './tauri.webp'
 
 export const jobs = [
   {
@@ -96,6 +99,7 @@ export const jobs = [
 export const languages = [
 	{img: javascript, title: 'JavaScript'},
 	{img: typescript, title: 'TypeScript'},
+	{img: php, title: 'PHP'},
 	{img: python, title: 'Python'},
 	{img: rust, title: 'Rust'},
 	{img: html, title: 'HTML'},
@@ -104,10 +108,12 @@ export const languages = [
 
 export const frameworks = [
 	{img: reactLogo, title: 'React js'},
-	{img: express, title: 'Express'},
 	{img: next, title: 'Next js'},
+	{img: laravel, title: 'Laravel'},
+	{img: express, title: 'Express'},
 	{img: flask, title: 'Flask'},
 	{img: rocket, title: 'Rocket'},
+	{img: tauri, title: 'Tauri'},
 ]
 
 export const skills = [
