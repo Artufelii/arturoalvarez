@@ -1,5 +1,6 @@
 import SocialList from './SocialList'
 import profile from '../assets/profile_picture.png'
+import resume from '../assets/ArturoAlvarez-Resume.pdf'
 
 const Greet = () => {
   return (
@@ -10,12 +11,16 @@ const Greet = () => {
         </div>
         <div className="greet-text">
           <div className="title">
-            <h1>Hi my name is Arturo Alvarez</h1>
+            <h1>Full-stack engineer for web and desktop products</h1>
           </div>
           <div className="me">
             <p>
-              I'm a Software engineer with hands-on experience building scalable web applications across the full stack. I thrive in collaborative environments and enjoy working alongside talented teams to solve complex problems. Always curious, always learning — I bring energy, clean code, and a commitment to delivering products that make a real difference.
+              I'm Arturo Alvarez. For 7 years I've shipped production systems end to end, with React and TypeScript on the front end and Laravel, Node.js and Rust on the back end. I care about clear interfaces, useful tests and systems that stay maintainable after launch.
             </p>
+          </div>
+          <div className="greet-actions">
+            <a className="see" href="#work">View selected work</a>
+            <a className="see" href={resume} download="ArturoAlvarez-Resume.pdf">Download CV</a>
           </div>
         </div>
       </div>

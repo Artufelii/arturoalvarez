@@ -37,8 +37,10 @@ export const jobs = [
     title:'Operativo',
     type:'Full Stack dev',
     year:'2025',
-    desc:'A desktop operations platform for a water utility: field reports, employee and department management, reporting and native printing. Built with Tauri 2, Rust, React 19 and MySQL, with JWT authentication and role-based access.',
-    tech:['Rust', 'Tauri', 'React', 'TypeScript', 'MySQL', 'Diesel'],
+    desc:'A Windows desktop app for a water utility: field reports, employee and department management, search and report printing. Built with Tauri 2, Rust, React 19 and TypeScript, with JWT sessions and an admin-only settings screen. The unsigned portable demo runs on SQLite with fictional data; credentials are included in LEEME.txt, and the public source is configured for MySQL.',
+    tech:['Rust', 'Tauri', 'React', 'TypeScript', 'MySQL', 'SQLite', 'Diesel'],
+    url:'/downloads/operativo-demo-win-x64.zip',
+    urlLabel:'Download demo (Windows x64)',
     github:'https://github.com/Artufelii/operativo_app'
   },
   {

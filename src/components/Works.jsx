@@ -4,7 +4,7 @@ import { jobs } from "../assets/db"
 
 const Works = () => {
 	return(
-    <section className="works">
+    <section className="works" id="work">
       <div className="works-container">
         {jobs.map((job) => (
           <Work 
