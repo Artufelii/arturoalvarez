@@ -50,7 +50,7 @@ const About = () => {
           <div className="with half-width">
             <SocialList />
           </div>
-          <a href={resume} download="ArturoAlvarez-Resume" className="see quarter-width">
+          <a href={resume} download="Arturo_Alvarez_CV_EN.pdf" className="see quarter-width">
             Get my resume
           </a>
         </div>
