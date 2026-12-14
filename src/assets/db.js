@@ -37,7 +37,7 @@ export const jobs = [
     title:'Operativo',
     type:'Full Stack dev',
     year:'2025',
-    desc:'A Windows desktop app for a water utility: field reports, employee and department management, search and report printing. Built with Tauri 2, Rust, React 19 and TypeScript, with JWT sessions and an admin-only settings screen. The unsigned portable demo runs on SQLite with fictional data; credentials are included in LEEME.txt, and the public source is configured for MySQL.',
+    desc:'A Windows desktop app for a water utility that handles roughly 200 reports per day from intake to resolution, replacing the Excel sheets previously used for pending, attended and historical reports. It also covers employee and department management, search and report printing. Built with Tauri 2, Rust, React 19 and TypeScript, with JWT sessions and an admin-only settings screen. The unsigned portable demo runs on SQLite with fictional data; credentials are in LEEME.txt, and the public source is configured for MySQL.',
     tech:['Rust', 'Tauri', 'React', 'TypeScript', 'MySQL', 'SQLite', 'Diesel'],
     url:'/downloads/operativo-demo-win-x64.zip',
     urlLabel:'Download demo (Windows x64)',
@@ -49,7 +49,7 @@ export const jobs = [
     title:'Censos App',
     type:'Full Stack dev',
     year:'2022',
-    desc:'A full-stack web application for business registration and census management in Coacalco City, Mexico. Built with a Rust backend for reliable data processing and a React frontend for a smooth user experience.',
+    desc:'A full-stack web application for business registration and census management in Coacalco City, Mexico, used to register roughly 3,500 businesses in the municipal census. Built with a Rust backend for reliable data processing and a React frontend for a smooth user experience.',
     tech:['Rust', 'Rocket', 'React', 'Typescript', 'MySQL'],
     url:'https://censos.arturoalvarez.website/',
     github:'https://github.com/Artufelii/censos-api'

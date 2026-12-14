@@ -261,13 +261,18 @@ hr {
   align-items: center;
 }
 
-.canopy p {
-  color: #aab1c2;
-}
-
 .canopy ul {
   display: flex;
-  gap: 25px;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.canopy li + li::before {
+  content: '·';
+  margin-right: 12px;
+  color: #8b93a5;
 }
 
 .extract {

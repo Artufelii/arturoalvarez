@@ -7,7 +7,6 @@ const Work = ({ img, title, type, year, desc, tech, url, urlLabel = 'Live demo',
       <div className="info">
         <h2 className="info-title">{title}</h2>
         <div className="canopy">
-          <p>CANOPY</p>
           <ul>
             <li>{type}</li>
             <li>{year}</li>
