@@ -190,6 +190,13 @@ hr {
 .social img {
   max-width: 24px;
   max-height: 24px;
+  filter: brightness(0) invert(0.82);
+  transition: filter 0.2s;
+}
+
+.social a:hover img,
+.social a:focus-visible img {
+  filter: brightness(0) invert(1);
 }
 
 .works {

@@ -17,7 +17,7 @@ const SocialList = () => {
       </li>
       <li>
         <a
-          href="https://www.linkedin.com/in/arturo-alvarez-martinez-ab9b77151/"
+          href="https://www.linkedin.com/in/arturoalvarez-martinez-ab9b77151/"
           className="a"
           target="_blank"
           rel="noopener noreferrer"
